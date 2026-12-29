@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="1020px" height="515px" font-size="16px"><style>
+@font-face {
+src: local('Consolas'), local('Consolas Bold');
+font-family: 'ConsolasFallback';
+font-display: swap;
+-webkit-size-adjust: 109%;
+size-adjust: 109%;
+}
+.header {fill: #7aa2f7;}
+.key {fill: #ff9e64;}
+.value {fill: #7dcfff;}
+.addColor {fill: #9ece6a;}
+.delColor {fill: #f7768e;}
+.cc {fill: #565f89;}
+text, tspan {white-space: pre;}
+</style><rect width="1020px" height="515px" fill="#1a1b26" rx="15"/><text x="15" y="30" fill="#c0caf5" class="ascii" xml:space="preserve">
+<tspan x="15" y="30">                                      </tspan>
+<tspan x="15" y="50">               :........              </tspan>
+<tspan x="15" y="70">            -::...........            </tspan>
+<tspan x="15" y="90">           =:...:.....:.:::           </tspan>
+<tspan x="15" y="110">          =:....--:-:-+=-=-:          </tspan>
+<tspan x="15" y="130">          -..-+++***++*#**+-          </tspan>
+<tspan x="15" y="150">          =-=+*####%%%%%%%%+          </tspan>
+<tspan x="15" y="170">          +**#***++**#%%##%*          </tspan>
+<tspan x="15" y="190">          **##*=-----*#+-=++          </tspan>
+<tspan x="15" y="210">         =+*##*+==+*+*%*++*#          </tspan>
+<tspan x="15" y="230">          =+*#######*##%%%%%          </tspan>
+<tspan x="15" y="250">          +++**##%#*++*#%%%%          </tspan>
+<tspan x="15" y="270">           ==+**##*+-:-=*###          </tspan>
+<tspan x="15" y="290">            ===+++=---===+**          </tspan>
+<tspan x="15" y="310">            =-::-=+++++**++           </tspan>
+<tspan x="15" y="330">            +=:.:-=++++*++            </tspan>
+<tspan x="15" y="350">          +##+:....::----.            </tspan>
+<tspan x="15" y="370">         :-**+=-.......==...          </tspan>
+<tspan x="15" y="390">        ....=**++=---=*%*.....        </tspan>
+<tspan x="15" y="410">      .......:=**#####%#=......       </tspan>
+<tspan x="15" y="430">     ...........:=****+:.........     </tspan>
+<tspan x="15" y="450">   ................................   </tspan>
+<tspan x="15" y="470">  ..................................  </tspan>
+<tspan x="15" y="490"> ...................................  </tspan>
+</text><text x="395" y="30" fill="#c0caf5" xml:space="preserve">
+<tspan x="395" y="30" class="header">eduardo@mango</tspan> -————————————————————————————————————————————-—-
+<tspan x="395" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">Linux (Bazzite, Arch)</tspan>
+<tspan x="395" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> .................................... </tspan><tspan class="value" id="age_data">4 años, 9 meses</tspan>
+<tspan x="395" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">UTN e Instituto Hilet (Docente) / Independiente</tspan>
+<tspan x="395" y="110" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Ingeniero Backend (Java &amp; Spring Boot)</tspan>
+<tspan x="395" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">JetBrains Suite, VSCode, Antigravity</tspan>
+<tspan x="395" y="150" class="cc">. </tspan>
+<tspan x="395" y="170" class="cc">. </tspan><tspan class="key">Lenguajes</tspan>.<tspan class="key">Código</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">Java, C#, TypeScript, SQL, Python, C</tspan>
+<tspan x="395" y="190" class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">Backend</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">Spring Boot, ASP.NET Core, Kafka, REST</tspan>
+<tspan x="395" y="210" class="cc">. </tspan><tspan class="key">Arquitectura</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">Hexagonal, Capas, Microservicios, SOLID</tspan>
+<tspan x="395" y="230" class="cc">. </tspan><tspan class="key">Datos</tspan>.<tspan class="key">DevOps</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">PostgreSQL, Docker, GitHub Actions, Linux</tspan>
+<tspan x="395" y="250" class="cc">. </tspan><tspan class="key">Ingeniería</tspan>.<tspan class="key">IA</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">Claude Code, Antigravity, Cursor, MCP</tspan>
+<tspan x="395" y="270" class="cc">. </tspan><tspan class="key">Idiomas</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Español (Nativo), Inglés (C1)</tspan>
+<tspan x="395" y="310" class="header">- Contacto</tspan> -———————————————————————————————————————————————-—-
+<tspan x="395" y="330" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">eduardomango08@gmail.com</tspan>
+<tspan x="395" y="350" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">eduardo-mango</tspan>
+<tspan x="395" y="370" class="cc">. </tspan><tspan class="key">Portfolio</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">eduardomango.com.ar</tspan>
+<tspan x="395" y="390" class="cc">. </tspan><tspan class="key">Ubicación</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">Mar del Plata, Argentina</tspan>
+<tspan x="395" y="430" class="header">- Estadísticas GitHub</tspan> -————————————————————————————————————-—-
+<tspan x="395" y="450" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> ..... </tspan><tspan class="value" id="repo_data">0</tspan> {<tspan class="key">Contribuidos</tspan>: <tspan class="value" id="contrib_data">0</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ................ </tspan><tspan class="value" id="star_data">0</tspan>
+<tspan x="395" y="470" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> ..................... </tspan><tspan class="value" id="commit_data">0</tspan> | <tspan class="key">Seguidores</tspan>:<tspan class="cc" id="follower_data_dots"> ........... </tspan><tspan class="value" id="follower_data">0</tspan>
+<tspan x="395" y="490" class="cc">. </tspan><tspan class="key">Líneas de Código</tspan>:<tspan class="cc" id="loc_data_dots"> ........................... </tspan><tspan class="value" id="loc_data">0</tspan> ( <tspan class="addColor" id="loc_add">0</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor" id="loc_del">0</tspan><tspan class="delColor">--</tspan> )
+</text></svg>

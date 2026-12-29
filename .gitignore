@@ -1,0 +1,6 @@
+*.pdf
+WhatsApp Image *.jpeg
+__pycache__/
+*.pyc
+.venv/
+preview_*.png
